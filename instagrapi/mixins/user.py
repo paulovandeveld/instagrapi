@@ -175,8 +175,7 @@ class UserMixin:
                     f"https://www.instagram.com/api/v1/users/web_profile_info/?username={username}",
                     headers=temporary_public_headers,
                 )
-            )["data"]["user"],
-            update_headers=update_headers,
+            )["data"]["user"]
         )
         return data
 

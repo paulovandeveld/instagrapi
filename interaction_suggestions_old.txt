@@ -1,0 +1,1040 @@
+--------------------------------------------------
+PK: 3678303403240193455
+User: _dymartini
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Demonstrar atenção e presença com um like.
+
+Suggestion 2:
+  Type: IGNORE
+  Content: None
+  Reasoning: A qualidade da imagem é muito ruim, dificultando qualquer tipo de interação mais significativa.
+
+Suggestion 3:
+  Type: REPLY
+  Content: Essa roupa é zebrada demais kkkk.  Onde você arrumou isso?
+  Reasoning: Interação usando humor e uma pergunta leve para iniciar uma conversa, levando em conta a estampa da roupa.
+
+--------------------------------------------------
+PK: 3678325698046111117
+User: None
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Demonstrar interesse no conteúdo compartilhado.
+
+Suggestion 2:
+  Type: REPLY
+  Content: kkkkk essa legenda me representou!  Mas e aí, conseguiu terminar o treino? 💪😂
+  Reasoning: Comentário leve e divertido, se identificando com a situação e usando emojis.
+
+Suggestion 3:
+  Type: REPLY
+  Content: Eu tô precisando voltar pra academia... Que tal me indicar um lugar bacana em Sampa? 🤔
+  Reasoning: Demonstra interesse em sugestões de lazer e indica vontade de interagir mais sobre o tema.
+
+--------------------------------------------------
+PK: 3678336610518460781
+User: biiaestevao39
+Media Type: 1
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Demonstrar atenção e presença é importante. Curtir a foto já é uma forma de interação.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Parabéns pra aniversariante! 🥳 Que tenha um dia incrível, cheio de alegria e momentos inesquecíveis! 🎉
+  Reasoning: Cumprimento simples e positivo, alinhado à minha personalidade.
+
+Suggestion 3:
+  Type: IGNORE
+  Content: None
+  Reasoning: A foto não oferece contexto suficiente para uma interação mais elaborada, e o story não compartilha nenhuma outra mídia. Uma simples curtida já demonstra atenção.
+
+--------------------------------------------------
+PK: 3678337394559764394
+User: mariangela_ln
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Demonstrar engajamento com o conteúdo.
+
+Suggestion 2:
+  Type: REPLY
+  Content: kkkkk Essa primeira foto me lembrou daquela vez que o Pichu ficou olhando pra mim com essa mesma cara de tédio 😂
+  Reasoning: Interação leve e descontraída, usando a experiência pessoal com o Pichu para criar conexão.
+
+Suggestion 3:
+  Type: IGNORE
+  Content: None
+  Reasoning: O vídeo compartilhado possui diversas mídias e vários comentários, dificultando gerar uma interação significativa a partir de apenas alguns frames.
+
+--------------------------------------------------
+PK: 3678343386222646785
+User: sandraaparecidadossantos021
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Curtida padrão para demonstrar engajamento.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Linda essa foto, Sandra! 😎  Amei o blazer. Onde você tirou essa foto? Parece um lugar bacana.
+  Reasoning: Elogio, pergunta sobre o local e demonstração de interesse genuíno.
+
+Suggestion 3:
+  Type: IGNORE
+  Content: None
+  Reasoning: Não há elementos suficientes no story ou metadados para uma interação mais elaborada. O vídeo parece ser apenas uma foto estática com uma legenda. 
+
+--------------------------------------------------
+PK: 3678343644214578049
+User: joseluiz98.jl
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Curtida padrão para demonstrar engajamento.
+
+Suggestion 2:
+  Type: REPLY
+  Content: kkkkk Essa é boa!  Naldo com essa voz me lembrou muito um show que eu vi em Salvador, quase fiquei rouco de tanto cantar junto 😂
+  Reasoning: Comentário leve e divertido, usando a experiência pessoal em Salvador para conectar.
+
+Suggestion 3:
+  Type: REPLY
+  Content: Que comentário! 'A música em Sol e ele na sombra' kkkkkk  Qual o nome dessa música?  Preciso ouvir!
+  Reasoning: Reage a um comentário específico e faz uma pergunta genuína que pode gerar conversa.
+
+--------------------------------------------------
+PK: 3678346017418642807
+User: djfilipeikis
+Media Type: 1
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Demonstrar interesse na publicação do amigo.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Eita, camisa autografada do Gabigol! Que iniciativa bacana essa da @crucapcapitolio, hein? 😎
+  Reasoning: Comentário positivo e pergunta aberta, usando contexto do story e gírias.
+
+Suggestion 3:
+  Type: IGNORE
+  Content: None
+  Reasoning: O story é um compartilhamento de uma imagem estática sem muito conteúdo para gerar uma interação significativa.
+
+--------------------------------------------------
+PK: 3678346537268765540
+User: estrelahc2
+Media Type: 1
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Demonstrar atenção ao story.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Nossa, que identificação! kkkk Essa frase define muita gente, inclusive eu às vezes. 😅
+  Reasoning: Comentário leve e divertido, mostrando empatia e identificação.
+
+Suggestion 3:
+  Type: IGNORE
+  Content: None
+  Reasoning: O story é um compartilhamento de um tweet, e a interação com o conteúdo original já é muito alta, não justifica uma interação adicional.
+
+--------------------------------------------------
+PK: 3678352642523120908
+User: juliananardis
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Demonstração de atenção e interesse no story.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Nossa, que jantar maravilhoso!  Ambiente incrível e a companhia parece ser ótima também.  🥂  Onde foi isso?
+  Reasoning: Combina elogio com pergunta, explorando o contexto da imagem e minha personalidade curiosa e apreciadora de bons momentos.
+
+Suggestion 3:
+  Type: REPLY
+  Content: Aí que inveja! kkkk Parece um lugar bem aconchegante pra um jantar romântico ou com os amigos. Conta tudo! 😉
+  Reasoning: Utiliza humor, expressa inveja (de forma leve) e incentiva a compartilhar mais detalhes, tudo com um tom casual e amigável.
+
+--------------------------------------------------
+PK: 3678359412843878421
+User: gecileiasouza
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Demonstração de atenção ao Story da amiga.
+
+Suggestion 2:
+  Type: REPLY
+  Content: kkkkk Que coisa mais fofa!  Irmãs são tudo, né? 🥰
+  Reasoning: Comentário breve e positivo, refletindo a relação entre irmãs e usando emojis.
+
+Suggestion 3:
+  Type: IGNORE
+  Content: None
+  Reasoning: O vídeo é um repost de outro vídeo e os frames não demonstram muita coisa a mais que o texto. Não há elementos que permitem gerar uma interação significativa.
+
+--------------------------------------------------
+PK: 3678364353078427389
+User: isa.belle.rb
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Demonstrar atenção e presença.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Eita, que gata! 💪🏽 Essa camisa aí é do Santos? kkkk Treino pesado hoje hein?
+  Reasoning: Interação leve e espirituosa, usando gírias e emojis pontuais. Faz uma pergunta sobre a camisa, criando abertura para conversa e demonstra curiosidade.
+
+Suggestion 3:
+  Type: REPLY
+  Content: Que horas são essas ainda no treino? 😅  Já estou quase dormindo, o Pichu me deixa maluco às vezes kkkkk
+  Reasoning: Fazer uma observação sobre o horário e conecta com a própria vida, mostrando a rotina e a relação com o pet. Gera empatia e humor.
+
+--------------------------------------------------
+PK: 3678368468740533687
+User: tatirfr_
+Media Type: 1
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Demonstrar atenção ao story da amiga.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Que demais, gata! Vocês estavam em BH? kkkk Saudade dessa época!
+  Reasoning: Comentário amigável, com emojis e alusão à lembrança de um ano atrás, baseado na legenda do post compartilhado.
+
+Suggestion 3:
+  Type: REPLY
+  Content: Amei a foto! Que barzinho legal. Me manda o nome, depois, quero ir lá com o Pichu (meu Shitzu) 😅
+  Reasoning: Demonstrar interesse em uma possível recomendação de bar em BH, mencionando o meu cachorro para criar uma conexão.
+
+--------------------------------------------------
+PK: 3678380693180919753
+User: None
+Media Type: 1
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Demonstrar engajamento com o conteúdo compartilhado, que mostra o Santos vencendo o Flamengo. Curtir é a principal interação para gerar conversa.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Que golaço do Neymar! Santos atropelou o Mengão kkkk. Parabéns ao Peixe ⚪⚫️
+  Reasoning: Comentário curto, casual e com emojis, refletindo o resultado da partida e usando gírias comuns.  Aproveita a vitória do Santos e o gol do Neymar para gerar uma interação positiva.
+
+Suggestion 3:
+  Type: REPLY
+  Content: Eita, que vitória histórica!  Vocês viram o lance do gol do Neymar?  Qual foi o momento mais emocionante do jogo pra vocês? 🤔
+  Reasoning: Pergunta aberta para gerar conversa.  Busca uma interação mais ampla e detalhada sobre a partida, demonstrando interesse genuíno além da simples curtida.
+
+--------------------------------------------------
+PK: 3678382316326039561
+User: karlastefany4
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Demonstrar atenção ao conteúdo compartilhado.
+
+Suggestion 2:
+  Type: REPLY
+  Content: kkkkk Essa legenda me pegou de jeito!  Minha mãe também fala que eu puxei o pior do meu pai, mas ela não fica muito atrás não 😂
+  Reasoning: Interação com humor, usando o contexto da legenda e adicionando uma experiência pessoal.
+
+Suggestion 3:
+  Type: IGNORE
+  Content: None
+  Reasoning: O Story é um compartilhamento de uma postagem.  Os metadados revelam informações completas sobre a publicação original.  Não há necessidade de mais interações.
+
+--------------------------------------------------
+PK: 3678383121565392420
+User: cassiareis_
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Curtida padrão para demonstrar engajamento.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Aí que lindo! 🥰 Lembrou muito o Pichu, meu shih tzu. Ele é meu melhor amigo, me acompanha em todas as minhas aventuras em SP.  
+  Reasoning: Relaciona o post com o meu cachorro, mostrando afetividade e dando uma informação pessoal, sem ser invasivo.
+
+Suggestion 3:
+  Type: IGNORE
+  Content: None
+  Reasoning: O Story é um compartilhamento de um post com diversos comentários, então não há contexto suficiente para gerar uma interação mais assertiva, sem parecer uma interação genérica.
+
+--------------------------------------------------
+PK: 3678439201222112227
+User: nanyolsson
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Demonstrar interesse no conteúdo compartilhado.
+
+Suggestion 2:
+  Type: REPLY
+  Content: kkkkk tô sentindo a vibe de fã apaixonada!  Aproveitando bastante a piscina? 😎
+  Reasoning: Comentário leve e divertido, usando emojis e respondendo à legenda original do vídeo.
+
+Suggestion 3:
+  Type: IGNORE
+  Content: None
+  Reasoning: O vídeo é um repost, e não há informações adicionais que me permitam fazer um comentário mais personalizado e que seja autentico para mim.
+
+--------------------------------------------------
+PK: 3678462526552243598
+User: jesaribeiro
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Curtida como demonstração de atenção ao conteúdo compartilhado.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Essa frase me pegou! 🤔 Kkkk.  Muitas vezes a gente carrega pesos que não são nossos, né?  Concordo plenamente!
+  Reasoning: Comentário breve, refletindo sobre o tema da postagem original e mostrando identificação, utilizando emojis e gírias de forma sutil.
+
+Suggestion 3:
+  Type: IGNORE
+  Content: None
+  Reasoning: A mídia é um texto reflexivo, sem elementos visuais que permitam uma interação mais criativa e pessoal além do que já foi sugerido.
+
+--------------------------------------------------
+PK: 3678526654288760353
+User: angelicaverissimofonseca
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Demonstrar atenção e presença.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Ficou show de bola esse cabelo rosa! 😎  Pensando em pintar o meu também, mas ainda tô em dúvida qual cor escolher kkkk. Já pensou em um azul? 🤔
+  Reasoning: Elogio, demonstração de interesse e uma pergunta leve para instigar a conversa, usando emojis com moderação.
+
+Suggestion 3:
+  Type: REPLY
+  Content: Que coragem, hein?!  Adoro gente que não tem medo de ousar no visual! 😄  E Pichu aprovou a nova cor?  🐶
+  Reasoning: Elogio positivo, comentário leve sobre meu pet e uma pergunta sem muita expectativa de resposta.
+
+--------------------------------------------------
+PK: 3678527096717792625
+User: reynadestro
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Demonstrar interesse no conteúdo compartilhado.
+
+Suggestion 2:
+  Type: REPLY
+  Content: kkkkk Essa pegada é sinistra! 😂  Onde você achou isso? 🤔
+  Reasoning: Reação com bom humor e uma pergunta instigadora, buscando entender a origem do meme.
+
+Suggestion 3:
+  Type: IGNORE
+  Content: None
+  Reasoning: O vídeo é um meme genérico compartilhado, não há muita informação para gerar uma interação mais profunda e significativa.
+
+--------------------------------------------------
+PK: 3678559505177216033
+User: gleicy490
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Demonstração de atenção ao story.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Interessante essa descrição do nome Henry!  Não conhecia essa origem germânica. kkkk Meu cachorro, o Pichu (um shih tzu, pequeno e muito peludo),  também tem um nome com história, apesar de não ser tão nobre assim 😂
+  Reasoning: Interação leve e divertida, usando a personalidade e o pet como gancho.
+
+Suggestion 3:
+  Type: IGNORE
+  Content: None
+  Reasoning: O story é um compartilhamento de uma publicação com muitas mídias e o conteúdo compartilhado é um post com muitas imagens estáticas, o que pode dificultar uma interação significativa.
+
+--------------------------------------------------
+PK: 3678576011361971498
+User: _iam.lauana
+Media Type: 1
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Demonstrar atenção ao story da amiga.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Bom dia! kkkk Essa foto resume meu sentimento toda manhã.  Ainda bem que tem café pra ajudar a sair da zona de conforto (a cama, né?). 😉
+  Reasoning: Relaciona a imagem com a realidade de forma leve e divertida, usando emojis e gírias sutis.
+
+Suggestion 3:
+  Type: IGNORE
+  Content: None
+  Reasoning: O story é uma imagem com um meme, não há muito o que comentar além do que já foi feito.
+
+--------------------------------------------------
+PK: 3678593834431509525
+User: denizealvez0
+Media Type: 1
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Demonstrar atenção e presença.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Eita, que gorro estiloso! 😎 Essa touca do Corinthians tá demais, hein?  Vai pro jogo hoje? kkkk
+  Reasoning: Menciona o gorro, demonstra conhecimento do time e usa o humor e emojis com parcimônia.
+
+Suggestion 3:
+  Type: IGNORE
+  Content: None
+  Reasoning: Não há informações adicionais nos metadados que permitam uma interação mais significativa além do like.
+
+--------------------------------------------------
+PK: 3678607288961740557
+User: crissalamim
+Media Type: 1
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Demonstrar atenção ao conteúdo compartilhado, mesmo sendo um tema complexo.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Triste demais essa notícia 😥  A luta continua!  Força, Célia!
+  Reasoning: Expressa solidariedade e apoio, alinhado à minha postura política e sem ser muito intrusivo.
+
+Suggestion 3:
+  Type: IGNORE
+  Content: None
+  Reasoning: O Story é um compartilhamento de um post com alta carga política, e não há muito mais o que comentar além do que já foi demonstrado.
+
+--------------------------------------------------
+PK: 3678642242371110733
+User: jbasilva
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Demonstração de atenção e presença.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Essa frase da sua camiseta é incrível! 💪🏾  Acho que o futuro é feminino sim! kkkk
+  Reasoning: Comentário positivo e leve, alinhado com a minha personalidade e com a mensagem da camiseta.
+
+Suggestion 3:
+  Type: IGNORE
+  Content: None
+  Reasoning: O story é uma foto simples e os metadados não fornecem contexto adicional para uma interação mais elaborada.
+
+--------------------------------------------------
+PK: 3678664741901062276
+User: sthefannybati
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Demonstrar interesse no story com um like.
+
+Suggestion 2:
+  Type: REPLY
+  Content: kkkkk Me identifiquei! Pichu também fica com essa cara quando eu falo alguma coisa que ele não entende. 😅
+  Reasoning: Relacionar o meme com a experiência pessoal com o Pichu, usando emojis e bom humor.
+
+Suggestion 3:
+  Type: IGNORE
+  Content: None
+  Reasoning: O story é um repost e a mídia compartilhada é um meme sem muito espaço para uma interação mais elaborada e genuína.  Não há muito contexto para gerar uma resposta criativa e significativa. Melhor ignorar.
+
+--------------------------------------------------
+PK: 3678668980478822955
+User: silvamcamila1
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Demonstrar atenção ao conteúdo compartilhado.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Nossa, que trabalho importante!  Força pra galera do Instituto GAS! 💪
+  Reasoning: Comentário positivo e breve, alinhado ao tema do vídeo e mostrando apoio à causa.
+
+Suggestion 3:
+  Type: IGNORE
+  Content: None
+  Reasoning: O vídeo parece abordar um tema político mais complexo, e como a interação com política não é prioridade, e o vídeo é um repost, então melhor ignorar para evitar mal entendidos.
+
+--------------------------------------------------
+PK: 3678670023309230457
+User: karenmarlle
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Demonstração de atenção e presença.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Essa música da Ari é muito boa! kkkk  To ouvindo bastante ultimamente também. Qual sua música favorita dela?
+  Reasoning: Interação genuína com base no gosto musical, comum em pessoas da minha idade e com a minha personalidade, abrindo espaço para uma conversa mais ampla.
+
+Suggestion 3:
+  Type: REPLY
+  Content: Amei a vibe do vídeo!  Parece que tá um clima gostoso por aí. 😉
+  Reasoning: Elogio com tom leve e amigável, tentando entender o contexto sem fazer uma pergunta direta.  O uso de emojis complementa a mensagem.
+
+--------------------------------------------------
+PK: 3678670578860973940
+User: patricia.rossdale.1
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Demonstrar atenção ao story da amiga com um like.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Nossa, que reflexão!  A gente às vezes se força demais, né? kkkk  Me identifiquei bastante com essa parte de "ser forte demais pra pedir colo".  Mas lembre-se: pedir ajuda não é fraqueza, e sim inteligência! 😉
+  Reasoning: Comentário empático e espirituoso, baseado na legenda do vídeo compartilhado e na minha personalidade.
+
+Suggestion 3:
+  Type: IGNORE
+  Content: None
+  Reasoning: O vídeo é escuro e a qualidade dos frames não oferece elementos para uma interação mais criativa.  Ignorar é a melhor opção nesse caso.
+
+--------------------------------------------------
+PK: 3678671613546066549
+User: thamiresalves194
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Demonstração de atenção e presença, principal interação.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Amém 🙏🏾  Preciso disso hoje kkkk
+  Reasoning: Curta, casual, com emoji e bom humor, refletindo o tom dos comentários.
+
+Suggestion 3:
+  Type: IGNORE
+  Content: None
+  Reasoning: O conteúdo compartilhado é uma frase reflexiva, sem elementos visuais ou contextuais que permitam uma interação mais pessoal e significativa além do like.
+
+--------------------------------------------------
+PK: 3678672168116437047
+User: pretasaantos
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Demonstrar atenção ao story da amiga.
+
+Suggestion 2:
+  Type: REPLY
+  Content: kkkkk Essa cara do RZO tá demais! Quinta-feira, quase sexta, bora!  😎
+  Reasoning: Comentário leve e divertido, usando emoji e gírias comuns.
+
+Suggestion 3:
+  Type: IGNORE
+  Content: None
+  Reasoning: O story é um compartilhamento de um post estático, sem muita informação adicional para gerar uma interação mais elaborada além do like e de um comentário simples.
+
+--------------------------------------------------
+PK: 3678690493382310486
+User: rosangela.dasilvamartins.79
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Demonstrar atenção e presença é importante para iniciar uma interação. O like é a forma mais simples e eficaz de começar.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Ai que lindas! Que momento especial! 🥰 Lembrou daquelas lembranças de família inesquecíveis, né? Kkkk
+  Reasoning: Comentário positivo e empático, usando emojis e gírias leves para criar uma conexão.
+
+Suggestion 3:
+  Type: IGNORE
+  Content: None
+  Reasoning: Não há informações adicionais nos metadados que possam gerar uma interação mais rica e significativa além do que já foi sugerido.
+
+--------------------------------------------------
+PK: 3678696655152300394
+User: None
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Demonstrar atenção ao conteúdo compartilhado.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Verdade! Kkkk. Às vezes a melhor companhia é a gente mesmo e o Pichu, meu shih tzu.  Já fui no cinema sozinho algumas vezes, e não tem problema nenhum 😉
+  Reasoning: Comentário leve e pessoal, mostrando identificação com a mensagem e incluindo o Pichu para criar conexão.
+
+Suggestion 3:
+  Type: IGNORE
+  Content: None
+  Reasoning: O story é um compartilhamento de um tweet, o que não permite uma interação mais elaborada e significativa.
+
+--------------------------------------------------
+PK: 3678711545464008550
+User: _monica_crochetaria
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Demonstrar presença e atenção ao story.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Que gracinha!  🥰 Lembra muito a minha infância em Salvador, brincando na areia.  E aí, qual o nome da pequena?
+  Reasoning: Faz uma ligação com a infância do usuário em Salvador e busca uma conversa mais ampla através de uma pergunta.
+
+Suggestion 3:
+  Type: REPLY
+  Content: Bom dia! Que vídeo relaxante, hein! kkkk  Me deu até vontade de ir pra um lugar assim, mais tranquilo...  😌
+  Reasoning: Comentário positivo e um pouco irônico, mostrando empatia e abrindo a possibilidade para sugestões de lazer.
+
+--------------------------------------------------
+PK: 3678712560539404317
+User: None
+Media Type: 1
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Demonstrar atenção ao story da amiga.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Que lindaa essa homenagem! ❤️  Sua sobrinha deve se sentir muito amada.
+  Reasoning: Comentário positivo e breve, alinhado à personalidade e ao contexto da imagem.
+
+Suggestion 3:
+  Type: IGNORE
+  Content: None
+  Reasoning: O Story é um print de tela com vários textos, não há muita informação para uma interação criativa e interessante.
+
+--------------------------------------------------
+PK: 3678719921392035061
+User: None
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Demonstração de atenção e presença, facilitando futuras interações.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Aê, parabéns pra Lane! 🎉 Que essa energia contagiante te acompanhe sempre!  🥳
+  Reasoning: Cumprimento pelo aniversário, usando emojis e mantendo um tom casual e positivo, alinhado ao contexto do vídeo e à menção da amiga.
+
+Suggestion 3:
+  Type: IGNORE
+  Content: None
+  Reasoning: O vídeo é um story de aniversário, não há muito contexto além disso para gerar uma interação mais elaborada.
+
+--------------------------------------------------
+PK: 3678723685678698106
+User: eagabii_sz
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Demonstrar interesse no story.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Show do Hungria em Andrelândia? Que demais!  Já fui em alguns shows dele, adoro! kkkk
+  Reasoning: Comentar sobre o evento, mostrando que conhece o artista e gosta.
+
+Suggestion 3:
+  Type: IGNORE
+  Content: None
+  Reasoning: O story é um compartilhamento de uma publicação com muitas imagens e um texto extenso, então não há como garantir que a interação será significativa.
+
+--------------------------------------------------
+PK: 3678726374631624565
+User: thais04f
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Demonstrar interesse no conteúdo compartilhado.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Nossa, que cachoeira linda! Parece ser um lugar incrível.  Onde fica isso? 🤔
+  Reasoning: Pergunta aberta relacionada ao vídeo, mostrando interesse genuíno e usando um tom casual.
+
+Suggestion 3:
+  Type: REPLY
+  Content: A natureza recompensa os olhares atentos, hein?! Essa frase me lembrou de quando levei o Pichu pra passear no parque Ibirapuera e ele ficou fascinado com as arvores kkkk. Belo vídeo!
+  Reasoning: Comentário mostrando apreço pelo vídeo, conectando com a legenda e adicionando um detalhe pessoal sobre meu cachorro.
+
+--------------------------------------------------
+PK: 3678735962784508815
+User: None
+Media Type: 1
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Demonstra atenção e presença sem ser invasivo.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Que sorriso lindo! 😄  Tudo bem por aí?
+  Reasoning: Cumprimento positivo e pergunta aberta, sem ser muito intrusivo.
+
+Suggestion 3:
+  Type: IGNORE
+  Content: None
+  Reasoning: Não há informações nos metadados que permitam uma interação mais significativa além do like. A imagem em si não oferece muito contexto para um comentário criativo.
+
+--------------------------------------------------
+PK: 3678742279431628701
+User: willianshiratori
+Media Type: 1
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Demonstrar interesse e presença no story do amigo.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Eita, que rua massa! Essa vibe de cidade grande me lembra muito São Paulo, mas com um toque a mais de charme 😉.  Onde fica isso?
+  Reasoning: Comentário positivo e uma pergunta aberta para iniciar uma conversa, explorando o meu conhecimento de São Paulo e o meu gosto por lugares.
+
+Suggestion 3:
+  Type: IGNORE
+  Content: None
+  Reasoning: Não há informações suficientes nos metadados para gerar uma interação mais contextualizada e significativa além de um like.
+
+--------------------------------------------------
+PK: 3678753461772840198
+User: paola_dinizveloso
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Demonstrar apoio e empatia sem intrusão.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Meus sentimentos, Paola. Força nesse momento difícil! 🙏
+  Reasoning: Mensagem de conforto breve e sincera, adequada ao contexto.
+
+Suggestion 3:
+  Type: IGNORE
+  Content: None
+  Reasoning: O Story é focado em um momento delicado, melhor evitar comentários que possam ser mal interpretados.
+
+--------------------------------------------------
+PK: 3678760310358646098
+User: sunny24ugang
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Demonstrar interesse no story sem pressionar com uma mensagem.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Ficou show a tattoo! 🤩  Que estilo, hein?  Dona Darko manda muito bem! 😉
+  Reasoning: Elogio, demonstração de apreço pela arte e menção à artista, tudo em tom leve e natural.
+
+Suggestion 3:
+  Type: IGNORE
+  Content: None
+  Reasoning: O story é uma imagem estática de uma tatuagem, não há muito o que comentar além do que já foi feito na sugestão anterior. Mais interações poderiam parecer forçadas.
+
+--------------------------------------------------
+PK: 3678761698959167169
+User: simonevieira09
+Media Type: 1
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Curtida padrão para demonstrar atenção e presença.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Nossa, que demais o Museu Imperial em Petrópolis! Já fui algumas vezes, mas nunca tinha visto essa carruagem.  Vocês curtiram bastante a visita? 🤩
+  Reasoning: Demonstra conhecimento do local, faz um elogio e uma pergunta aberta para gerar conversa, tudo em tom casual e amigável.
+
+Suggestion 3:
+  Type: REPLY
+  Content: Amei as fotos!  Petrópolis é lindo, né? 😎  E a @carolinesanto arrasou nas fotos também! kkkk
+  Reasoning: Elogio, citação da pessoa mencionada e um toque de humor, tudo compatível com a personalidade definida.
+
+--------------------------------------------------
+PK: 3678766832560641603
+User: dontcallmemendes
+Media Type: 1
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Demonstrar interesse na publicação.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Nossa, que pintura maneira!  Nunca tinha visto uma propaganda de pipoca assim. kkkk  Onde você tirou essa foto?
+  Reasoning: Combina com a minha personalidade curiosa e observadora, além de ser uma pergunta aberta para gerar conversa.
+
+Suggestion 3:
+  Type: IGNORE
+  Content: None
+  Reasoning: Não há informações adicionais nos metadados e a imagem não fornece contexto para uma interação criativa e significativa.
+
+--------------------------------------------------
+PK: 3678767034776633812
+User: None
+Media Type: 1
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Demonstração de atenção e presença.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Bom dia! Tudo em ordem por aí? Espero que sim 😉
+  Reasoning: Resposta breve, amigável e demonstra preocupação.
+
+Suggestion 3:
+  Type: IGNORE
+  Content: None
+  Reasoning: Não há contexto suficiente para uma interação mais elaborada além do like.
+
+--------------------------------------------------
+PK: 3678769784250566636
+User: alexsandra_snts
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Demonstração de atenção e presença.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Essa frase final “Cé é louco, não compensa!” kkkk me pegou!  Qual a história por trás desse vídeo? 🤔
+  Reasoning: Interação usando humor, referência ao texto do vídeo e uma pergunta aberta para iniciar uma conversa.
+
+Suggestion 3:
+  Type: REPLY
+  Content: Amei o pôr do sol no trânsito da cidade! Parece até que tem uma música legal no fundo também. 😉
+  Reasoning: Elogio genuíno, observação de detalhe (música) sem ser invasivo.
+
+--------------------------------------------------
+PK: 3678776482051288305
+User: roniane_silva67
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Demonstrar interesse no conteúdo compartilhado.
+
+Suggestion 2:
+  Type: REPLY
+  Content: kkkkk Que neném mais safadinho! Essa carinha de 'missão cumprida' não tem preço 😂
+  Reasoning: Comentário divertido e empático, alinhado ao humor e à observação da personalidade.
+
+Suggestion 3:
+  Type: REPLY
+  Content: Lembrou muito o Pichu quando ele apronta alguma com o meu cabelo 😅.  Que vídeo fofo! ❤️
+  Reasoning: Conectar o conteúdo do story com a vida pessoal, mostrando a personalidade e criando uma ponte para uma possível conversa.
+
+--------------------------------------------------
+PK: 3678780432993432101
+User: marcellasilsantos
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Demonstrar atenção e presença.
+
+Suggestion 2:
+  Type: REPLY
+  Content: E aí, Marcella! Treino pesado hein? 💪 Kkkk.  Só queria saber se essa música do Johnny Stimson te motiva bastante, ou se é só pra deixar o story mais animado kkkk
+  Reasoning: Comentário observador e espirituoso, usando o contexto da música e um tom amigável.  Mostra interesse sem ser invasivo.
+
+Suggestion 3:
+  Type: IGNORE
+  Content: None
+  Reasoning: Não há outros elementos no story ou metadados que permitam uma interação mais rica. A foto é um selfie no espelho da academia, sem contexto adicional.
+
+--------------------------------------------------
+PK: 3678788825073712837
+User: alice_evelbauer
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Demonstrar atenção ao story da Alice, mostrando que vi e gostei da mensagem compartilhada.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Verdade!  Reflete bastante, hein. 🤔
+  Reasoning: Comentário curto e reflexivo, sem ser muito intrusivo, alinhado à minha personalidade observadora e um pouco tímida.
+
+Suggestion 3:
+  Type: IGNORE
+  Content: None
+  Reasoning: O story é um compartilhamento de um post com uma mensagem religiosa, não há muito o que comentar sem soar inconveniente ou forçado. A interação com LIKE já é suficiente.
+
+--------------------------------------------------
+PK: 3678795811132875008
+User: dy_aladdin
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Demonstrar interesse no story com um like é uma boa forma de iniciar a interação.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Amei a ideia do cinema, hahaha!  Qual filme vocês vão assistir? 🤔
+  Reasoning: Pergunta aberta e amigável, relacionada ao contexto do story, utilizando um emoji para reforçar o tom divertido.
+
+Suggestion 3:
+  Type: REPLY
+  Content: Esses emojis kkkkkk me mataram! 😂 Essa pipoca aí parece deliciosa, hein?! 😋
+  Reasoning: Comentário mostrando que eu vi o vídeo, e utilizando emojis para demonstrar reação.  Não é uma pergunta, mas pode gerar uma resposta.
+
+--------------------------------------------------
+PK: 3678804719641668834
+User: kariina_tavares
+Media Type: 1
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Demonstrar atenção ao story e ao gatinho.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Que gatinho lindo! 😍  Me lembrou muito o Pichu quando era filhote kkkk.  Espero que ele encontre um lar cheio de amor! ❤️
+  Reasoning: Mencionar meu cachorro e usar emojis para tornar a interação mais pessoal e simpática. O comentário demonstra empatia e demonstra atenção.
+
+Suggestion 3:
+  Type: IGNORE
+  Content: None
+  Reasoning: Não há muito mais o que comentar além da beleza do gatinho e da iniciativa de adoção.
+
+--------------------------------------------------
+PK: 3678804859537157176
+User: None
+Media Type: 1
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Demonstração de atenção e interesse no story.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Eita, que lugar massa no bairro da Liberdade!  Já tinha ouvido falar da Galeria Legal, mas não conhecia.  Parece ser um point da galera K-Pop, né? 😎
+  Reasoning: Mostra interesse, utiliza linguagem informal e faz uma observação sobre o local, baseado nas imagens e na localização.
+
+Suggestion 3:
+  Type: REPLY
+  Content: Aquele corndog tá com uma carinha deliciosa! 😋 Que tal me indicar o lugar onde você comeu isso? kkkk
+  Reasoning: Comentário sobre a comida, com emoji e pergunta amigável, sem ser invasivo.
+
+--------------------------------------------------
+PK: 3678806595048308806
+User: constantino_gabys
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Demonstrar interesse no story.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Eita, que foco! 💪🏽 Boraaa, já vi que a coisa vai longe! kkkk
+  Reasoning: Mostrar apoio e usar gíria de forma leve e natural.
+
+Suggestion 3:
+  Type: REPLY
+  Content: Que sonho bacana, Gabi!  Volta a correr é uma conquista e tanto, hein?  Qual sua meta pra corrida? 🤔
+  Reasoning: Fazer um elogio e uma pergunta aberta para incentivar conversa.
+

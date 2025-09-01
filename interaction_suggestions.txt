@@ -1,0 +1,720 @@
+--------------------------------------------------
+PK: 3709427458106811231
+User: None
+Media Type: 1
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: A imagem é sobre jogos, um tema que pode render boas conversas e demonstrar interesses em comum.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Adoro Red Dead, muito bom!
+  Reasoning: Comentário simples e direto sobre um dos jogos, demonstrando aprovação e interesse.
+
+Suggestion 3:
+  Type: REPLY
+  Content: Zelda é atemporal! 😎
+  Reasoning: Comentário sobre outro jogo, demonstrando conhecimento e bom humor com emoji.
+
+--------------------------------------------------
+PK: 3709428790084102377
+User: grazi_rocha
+Media Type: 1
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: A foto é um 'tbt' com uma criança, demonstra nostalgia e uma lembrança de um momento feliz.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Que fofos!
+  Reasoning: Comentário simples e positivo sobre a foto, mostrando que você gostou do conteúdo.
+
+Suggestion 3:
+  Type: IGNORE
+  Content: None
+  Reasoning: O post é um 'tbt' com menção a outra pessoa, não há contexto para uma pergunta direta.
+
+--------------------------------------------------
+PK: 3709432984060387697
+User: None
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Conteúdo sobre o Corinthians, como torcedor, o 'like' é a reação mais natural.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Boa!🍕😋
+  Reasoning: Aproveitando o contexto de entrega e comida, um emoji de pizza e uma reação positiva.
+
+Suggestion 3:
+  Type: REPLY
+  Content: 🍕+⚽️ = ❤️
+  Reasoning: Comentário curto e que demonstra apreço pelos dois temas: Corinthians e comida.
+
+--------------------------------------------------
+PK: 3709434461965700216
+User: misskosmic
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: O vídeo parece mostrar o dia a dia da pessoa, um 'LIKE' é uma boa forma de demonstrar que você está vendo o story.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Show! Tá aproveitando bem o dia, hein?
+  Reasoning: Comentário simples e positivo sobre o vídeo, demonstrando interesse.
+
+Suggestion 3:
+  Type: REPLY
+  Content: Aprovado o look!
+  Reasoning: Um elogio casual sobre o visual, adequado para a situação.
+
+--------------------------------------------------
+PK: 3709436559612789410
+User: brenda_isadora__
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: O filtro engraçado é propício para um like, demonstrando apreciação pelo humor.
+
+Suggestion 2:
+  Type: REPLY
+  Content: 🤣
+  Reasoning: Um emoji de risada expressa que o story foi engraçado e cria uma interação leve.
+
+Suggestion 3:
+  Type: IGNORE
+  Content: None
+  Reasoning: A postagem é um vídeo com filtro e não oferece muito contexto para uma pergunta.
+
+--------------------------------------------------
+PK: 3709436598108190577
+User: waacastro
+Media Type: 1
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: A foto mostra um local externo e turístico, o que é um bom ponto de partida para uma interação.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Que lugar bacana! Já foi lá alguma vez?
+  Reasoning: Demonstra interesse e curiosidade pelo local, incentivando uma possível conversa sobre experiências.
+
+Suggestion 3:
+  Type: REPLY
+  Content: Belo Horizonte! Saudades de Minas!
+  Reasoning: Conecta com a localização da postagem, mostrando apreço pela cultura mineira.
+
+--------------------------------------------------
+PK: 3709437197716408098
+User: valeria.as14
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: O vídeo é engraçado e a legenda divertida, uma reação simples é suficiente.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Ainda bem que a cerveja não me chama, se não eu ia virar dependente kkkkk
+  Reasoning: Comentário com bom humor, dentro da minha personalidade, e sobre o tema do vídeo (cerveja).
+
+Suggestion 3:
+  Type: REPLY
+  Content: Hahahahaha! Genial!
+  Reasoning: Reação simples e positiva, demonstrando que gostei do conteúdo, sem a necessidade de perguntas.
+
+--------------------------------------------------
+PK: 3709439810676548460
+User: eunicollyabrantes
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: O post é um repost com um conteúdo divertido. Um like demonstra apoio.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Boa demais! 🤣
+  Reasoning: Comentário curto e positivo que demonstra que achei o vídeo engraçado.
+
+Suggestion 3:
+  Type: IGNORE
+  Content: None
+  Reasoning: A publicação é um repost de outra conta, portanto não há necessidade de fazer perguntas diretas.
+
+--------------------------------------------------
+PK: 3709444257083209821
+User: viiviih_bllo
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: O tema religioso, embora não diretamente alinhado com minhas preferências políticas, é um bom tema para demonstrar apoio.
+
+Suggestion 2:
+  Type: REPLY
+  Content: 🙏
+  Reasoning: Um emoji de oração demonstra empatia e apoio sem ser intrusivo.
+
+Suggestion 3:
+  Type: IGNORE
+  Content: None
+  Reasoning: É um repost, portanto, não é necessário fazer perguntas ou comentários sobre a atividade.
+
+--------------------------------------------------
+PK: 3709444900312916836
+User: biaberti
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: O tema é interessante e o post é um repost, o que indica que a pessoa gostou.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Que foto massa! Adoro gatos, me lembra o Pichu.
+  Reasoning: A imagem é de bom gosto e faz uma conexão com meu cachorro.
+
+Suggestion 3:
+  Type: IGNORE
+  Content: None
+  Reasoning: É um repost, então não preciso fazer perguntas diretas.
+
+--------------------------------------------------
+PK: 3709448162986926619
+User: fieltorcedor
+Media Type: 1
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: Demonstra apoio ao time do coração.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Boa! Já baixei e dei uma olhada, bem bacana. 😎
+  Reasoning: Comentário positivo sobre o conteúdo.
+
+Suggestion 3:
+  Type: REPLY
+  Content: Essa festa vai ser boa, hein?! 🤪
+  Reasoning: Mostra animação de forma leve e descontraída.
+
+--------------------------------------------------
+PK: 3709454742700508762
+User: dudx_gdy
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: O post é um meme engraçado, e a legenda indica que é um repost. Um 'LIKE' é uma reação apropriada.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Ainda bem que o Pichu não precisa usar capacete kkkk
+  Reasoning: Comentário leve e divertido sobre a imagem, envolvendo o meu cachorro.
+
+Suggestion 3:
+  Type: LIKE
+  Content: None
+  Reasoning: O post tem humor e é sobre um assunto universal (vida e trabalho). 'LIKE' é apropriado.
+
+--------------------------------------------------
+PK: 3709463130243404570
+User: lludy_elias
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: A postagem mostra uma academia e o usuário mencionou que não frequenta academia, então, um like demonstra apoio e reconhecimento.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Que massa, adoro brindes! 😅
+  Reasoning: Comentário sobre os brindes, demonstrando interesse no post.
+
+Suggestion 3:
+  Type: REPLY
+  Content: E eu aqui, maratonando séries com o Pichu! 😂
+  Reasoning: Comentário com humor sobre o tema academia e com menção ao meu cachorro.
+
+--------------------------------------------------
+PK: 3709463620012286820
+User: lunaferrers
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: O post tem tom de deboche e humor, um 'LIKE' demonstra que você entendeu a piada.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Kkkkk! Boa!
+  Reasoning: Um comentário simples, com bom humor, que demonstra aprovação.
+
+Suggestion 3:
+  Type: IGNORE
+  Content: None
+  Reasoning: A postagem é um repost, então não há contexto suficiente para uma interação mais profunda.
+
+--------------------------------------------------
+PK: 3709465536615201495
+User: fernandaandradebarros
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: A imagem é de um lugar bonito e a legenda tem um tom divertido. Um 'LIKE' é apropriado.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Que visual!
+  Reasoning: Comentário simples sobre o lugar e o vídeo, sem ser invasivo.
+
+Suggestion 3:
+  Type: IGNORE
+  Content: None
+  Reasoning: É um repost, e não há comentários nos metadados para me guiar.
+
+--------------------------------------------------
+PK: 3709465943362988725
+User: djfilipeikis
+Media Type: 1
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: O tema é bom e relevante, e o post incentiva a empatia.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Que iniciativa legal!
+  Reasoning: Comentário positivo e simples sobre a iniciativa.
+
+Suggestion 3:
+  Type: REPLY
+  Content: 😊
+  Reasoning: Um emoji de rosto sorrindo demonstra apoio.
+
+--------------------------------------------------
+PK: 3709466187890849054
+User: eiharry_13
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: O tema é futebol, e o post faz menção ao Corinthians. Um 'LIKE' é apropriado.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Essa camisa do Corinthians é linda demais! 😍
+  Reasoning: Expressa apreço pelo Corinthians e faz um comentário positivo, sem ser muito efusivo.
+
+Suggestion 3:
+  Type: IGNORE
+  Content: None
+  Reasoning: É um repost, portanto, uma resposta direta não é necessária.
+
+--------------------------------------------------
+PK: 3709467276564268516
+User: marinaninacv
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: A foto em preto e branco tem um bom enquadramento e iluminação, o que a torna visualmente agradável. Um 'LIKE' demonstra apreço.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Linda foto! 🥰
+  Reasoning: Um elogio simples e direto, que demonstra apreciação pela imagem.
+
+Suggestion 3:
+  Type: LIKE
+  Content: None
+  Reasoning: Como a pessoa é privada, é provável que ela goste de receber likes, e assim posso demonstrar apoio.
+
+--------------------------------------------------
+PK: 3709467508357524716
+User: constantino_gabys
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: O story celebra o aniversário de uma amiga, demonstrando apoio e empatia.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Parabéns pra ela! 🎉
+  Reasoning: Uma forma simples e direta de parabenizar, usando um emoji.
+
+Suggestion 3:
+  Type: REPLY
+  Content: Que a felicidade seja constante!
+  Reasoning: Uma frase motivacional para demonstrar apoio, sem ser muito formal.
+
+--------------------------------------------------
+PK: 3709467572958776696
+User: tigaraujo
+Media Type: 1
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: A imagem mostra um drink, e a legenda indica comemoração. Um like é apropriado.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Saúde! 🍹
+  Reasoning: Comentário curto e simpático, apropriado para a imagem e o contexto de comemoração.
+
+Suggestion 3:
+  Type: REPLY
+  Content: Que drink estiloso!
+  Reasoning: Elogio simples e direto ao drink.
+
+--------------------------------------------------
+PK: 3709469122049431405
+User: sandraaparecidadossantos021
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: O post tem uma mensagem positiva e inspiradora, uma reação simples é suficiente.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Adorei a mensagem!
+  Reasoning: Comentário curto e positivo sobre a mensagem da imagem.
+
+Suggestion 3:
+  Type: LIKE
+  Content: None
+  Reasoning: A imagem é um repost, com outros elementos sobrepostos, portanto, uma reação é suficiente.
+
+--------------------------------------------------
+PK: 3709469283010468763
+User: annak.santos.9
+Media Type: 1
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: O post é sobre jogos, um tema que pode gerar boas conversas e mostrar um pouco sobre meus gostos.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Sonic 2 é clássico! 😄
+  Reasoning: Comentário simples e direto sobre um dos jogos da imagem, demonstrando apreço e abrindo um diálogo.
+
+Suggestion 3:
+  Type: REPLY
+  Content: Kingdom Hearts, jogava muito no PS2! Que nostalgia!
+  Reasoning: Comentário que demonstra ter jogado e abre possibilidade de conversa sobre o tema.
+
+--------------------------------------------------
+PK: 3709471198045400830
+User: brammab_
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: A midia mostra o amigo em um ambiente que não é possível deduzir o contexto, um like demonstra apoio.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Show! Qual é a boa de hoje?
+  Reasoning: Perguntar sobre o que está acontecendo no vídeo demonstra interesse e pode iniciar uma conversa.
+
+Suggestion 3:
+  Type: LIKE
+  Content: None
+  Reasoning: Um like é suficiente, pois o vídeo não oferece um contexto claro para uma resposta mais elaborada.
+
+--------------------------------------------------
+PK: 3709474871694161346
+User: vickoliveira
+Media Type: 1
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: A foto é de um pet, o que é um tema que eu aprecio.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Que gatinho(a) mais fofo(a)!
+  Reasoning: Elogio ao pet.
+
+Suggestion 3:
+  Type: REPLY
+  Content: Own, coisa linda! 😍
+  Reasoning: Demonstrar afeto e usar um emoji para expressar emoção.
+
+--------------------------------------------------
+PK: 3709478234561000732
+User: ciganamc666
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: O vídeo mostra um bebê, algo que costuma gerar boas reações.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Que fofura! 😍
+  Reasoning: Um elogio simples e direto, que demonstra admiração.
+
+Suggestion 3:
+  Type: REPLY
+  Content: Coisa mais linda! 😊
+  Reasoning: Reforça a demonstração de apreço pelo bebê.
+
+--------------------------------------------------
+PK: 3709483767955285892
+User: dani_silvaa.23
+Media Type: 1
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: O post tem uma mensagem inspiradora, um 'LIKE' demonstra apoio e empatia.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Falou tudo! ✨
+  Reasoning: Um comentário curto e positivo para demonstrar que você concorda com a mensagem, sem parecer muito íntimo.
+
+Suggestion 3:
+  Type: IGNORE
+  Content: None
+  Reasoning: O post é um compartilhamento de um canal, não há contexto para uma interação mais elaborada.
+
+--------------------------------------------------
+PK: 3709485148132181334
+User: allyereis
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: O tema político é delicado e o post compartilha uma opinião forte. Um 'LIKE' demonstra apoio sem gerar um debate.
+
+Suggestion 2:
+  Type: REPLY
+  Content: 👊
+  Reasoning: Um emoji de punho demonstra apoio de forma concisa e empática.
+
+Suggestion 3:
+  Type: IGNORE
+  Content: None
+  Reasoning: O post é um repost e o tema é político, o que pode gerar discussões. Ignorar é uma boa opção para evitar conflitos.
+
+--------------------------------------------------
+PK: 3709486986328389437
+User: aruiva.brunna
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: O vídeo mostra paisagens de São Paulo, um tema interessante para demonstrar apoio e interesse.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Ainda bem que sou de sampa! 😅
+  Reasoning: Comentário divertido e que demonstra identificação com a cidade, usando uma gíria.
+
+Suggestion 3:
+  Type: REPLY
+  Content: Amo essa vibe da cidade!
+  Reasoning: Comentário simples e positivo sobre o conteúdo.
+
+--------------------------------------------------
+PK: 3709489635744875102
+User: eujennyk
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: A foto é fofa e a legenda demonstra carinho, um simples 'like' é o suficiente.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Que cena linda! 😍
+  Reasoning: Comentário positivo sobre a imagem e a legenda, demonstrando empatia.
+
+Suggestion 3:
+  Type: REPLY
+  Content: Fofura demais! 🥰
+  Reasoning: Comentário curto e afetuoso, adequado para o contexto da foto.
+
+--------------------------------------------------
+PK: 3709491691951828194
+User: nascidanonatal
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: A postagem parece ser sobre reflexões e autoconhecimento, um tema que geralmente merece apoio.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Curti a arte e as dicas, bom demais!
+  Reasoning: Comentário positivo e demonstra interesse no conteúdo, sem fazer perguntas diretas.
+
+Suggestion 3:
+  Type: IGNORE
+  Content: None
+  Reasoning: Conteúdo compartilhado, priorizar comentários nas outras postagens.
+
+--------------------------------------------------
+PK: 3709492423035759187
+User: anafloresmr
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: É um repost de um meme, o tema é interessante e pode render uma interação no futuro.
+
+Suggestion 2:
+  Type: REPLY
+  Content: kkkkkkk tipo isso!
+  Reasoning: O meme é engraçado e o comentário demonstra identificação e bom humor.
+
+Suggestion 3:
+  Type: REPLY
+  Content: TBT de traumas é genial!
+  Reasoning: Comentário curto e direto, demonstra apreciação pelo meme.
+
+--------------------------------------------------
+PK: 3709494829568069697
+User: None
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: O tema parece ser sobre religião/magia, então um 'LIKE' demonstra apoio sem ser intrusivo.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Hahaha, preciso dessa oração pra ontem!
+  Reasoning: Comentário levemente divertido sobre o conteúdo, mostrando interesse.
+
+Suggestion 3:
+  Type: IGNORE
+  Content: None
+  Reasoning: Como é um repost, é melhor não fazer perguntas diretas sobre o conteúdo.
+
+--------------------------------------------------
+PK: 3709495164198052648
+User: ingridalmeidaandrade
+Media Type: 1
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: A imagem é emotiva e demonstra carinho, um 'LIKE' é apropriado.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Que foto linda! 😍
+  Reasoning: Elogiar a foto demonstra apreciação pelo momento especial.
+
+Suggestion 3:
+  Type: IGNORE
+  Content: None
+  Reasoning: Como se trata de um momento íntimo e especial, uma interação mais direta poderia ser invasiva, então o 'IGNORE' é a melhor opção.
+
+--------------------------------------------------
+PK: 3709495975888155422
+User: None
+Media Type: 1
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: O post é sobre futebol, com tom favorável ao Atlético, posso demonstrar apoio.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Hahahahahaha! Acho que a gente pode sonhar, né?
+  Reasoning: Comentário leve e descontraído sobre futebol.
+
+Suggestion 3:
+  Type: IGNORE
+  Content: None
+  Reasoning: O post é um repost.
+
+--------------------------------------------------
+PK: 3709496542831315757
+User: endy_rosa
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: O meme é engraçado e fala sobre um tema comum, demonstrando empatia pela situação.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Essa cara de 'viciado' no café é impagável kkkkk
+  Reasoning: Comentário curto e engraçado, usando a gíria 'viciado' para gerar identificação e bom humor.
+
+Suggestion 3:
+  Type: LIKE
+  Content: None
+  Reasoning: Reforça a identificação com o meme.
+
+--------------------------------------------------
+PK: 3709496963529348120
+User: gal_marcelino
+Media Type: 2
+
+Suggestion 1:
+  Type: LIKE
+  Content: None
+  Reasoning: O post tem tom positivo e inspirador, um like demonstra apoio.
+
+Suggestion 2:
+  Type: REPLY
+  Content: Que massa! 🙏
+  Reasoning: Comentário breve e positivo para demonstrar apreço.
+
+Suggestion 3:
+  Type: IGNORE
+  Content: None
+  Reasoning: É um repost. Não há como saber o contexto e evitar perguntas diretas sobre o post.
+
