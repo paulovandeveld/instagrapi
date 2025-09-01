@@ -55,9 +55,6 @@ def parse_suggestions_file():
         if not pk_match or not user_match:
             continue
         
-        pk = pk_match.group(1)
-        user = user_match.group(1)
-        
         suggestions = []
         suggestion_blocks = re.findall(r"Suggestion \d+:\n  Type: (REPLY|LIKE|IGNORE)\n  Content: (.*?)\n  Reasoning: (.*?)\n", story_block, re.DOTALL)
         for s_type, s_content, s_reasoning in suggestion_blocks:
@@ -102,35 +99,19 @@ def perform_instagram_action(cl, callback_data, content):
 
     try:
         if action_type == 'reply':
-            thread = None
-            thread_id = None
             try:
                 thread = cl.direct_thread_by_participants([user_id_to_reply])
                 thread_id = json_value(thread, 'thread', 'thread_id')
-                cl.logger.info(f"direct_thread_by_participants result: {thread}")
-            except Exception as e:
-                cl.logger.info(f"Error getting thread by participants: {e}")
-                import traceback
-                traceback.print_exc()
-                pass
-
-            if not thread_id:
-                cl.logger.info(f"No DM thread found with user {user_id_to_reply}. Attempting to create a new one.")
+            except ClientNotFoundError:
+                cl.logger.info(f"No DM thread found with user {user_id_to_reply}. Creating a new one.")
                 create_payload = {
                     'recipient_users': f'["{user_id_to_reply}"]'
                 }
-                try:
-                    create_result = cl.private_request(
-                        'direct_v2/create_group_thread/',
-                        data=cl.with_default_data(create_payload)
-                    )
-                    cl.logger.info(f"create_group_thread API response: {create_result}")
-                    thread_id = create_result.get('thread', {}).get('thread_id')
-                except Exception as e_create:
-                    cl.logger.error(f"Error creating DM thread: {e_create}")
-                    import traceback
-                    traceback.print_exc()
-                    return f"❌ Error creating DM thread: {e_create}"
+                create_result = cl.private_request(
+                    'direct_v2/create_group_thread/',
+                    data=cl.with_default_data(create_payload)
+                )
+                thread_id = create_result.get('thread', {}).get('thread_id')
 
             if not thread_id:
                 return f"❌ Error: Could not find or create a DM thread for {username}."
@@ -145,18 +126,10 @@ def perform_instagram_action(cl, callback_data, content):
                 'text': content,
                 'thread_id': thread_id
             }
-            try:
-                result = cl.private_request(
-                    'direct_v2/threads/broadcast/reel_share/',
-                    data=cl.with_default_data(data)
-                )
-                cl.logger.info(f"reel_share API response: {result}")
-            except Exception as e_reel_share:
-                cl.logger.error(f"Error sharing reel: {e_reel_share}")
-                import traceback
-                traceback.print_exc()
-                return f"❌ Error sharing reel: {e_reel_share}"
-
+            result = cl.private_request(
+                'direct_v2/threads/broadcast/reel_share/',
+                data=cl.with_default_data(data)
+            )
             if result.get('status') == 'ok':
                 return f"✅ Replied to {username}'s story."
             else:
@@ -167,9 +140,6 @@ def perform_instagram_action(cl, callback_data, content):
         elif action_type == 'ignore':
             return f"⏭️ Ignored {username}'s story."
     except Exception as e:
-        cl.logger.error(f"An unexpected error occurred in perform_instagram_action: {e}")
-        import traceback
-        traceback.print_exc()
         if "replies to this story are disabled" in str(e).lower():
             return f"⚠️ Could not reply. {username} has disabled replies."
         return f"❌ An error occurred: {e}"
