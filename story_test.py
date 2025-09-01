@@ -15,7 +15,8 @@ SESSION_FILE = "session.json"
 
 # Users to exclude from processing
 BLACKLISTED_USERS = ['jeovago_', 'cesar.mariusso', 'markkzin_', 'dontcallmemendes', '_gpompeu_', 'unknowbeh', 'kaique_afonso', 'dy_aladdin', 
-                     '_aconimi', 'sergiosilveiraribeiro', 'ux.leticia', 'roberto_jacare', 'vini.evans', 'mohindi', 'freedfogaca', 'waacastro']
+                     '_aconimi', 'sergiosilveiraribeiro', 'ux.leticia', 'roberto_jacare', 'vini.evans', 'mohindi', 'freedfogaca', 'waacastro',
+                     'djfilipeikis', 'jeova.teixeiraguimaraes']
 
 # Create media directory if it doesn't exist
 MEDIA_FOLDER = "media"

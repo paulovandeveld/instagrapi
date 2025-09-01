@@ -99,10 +99,14 @@ def perform_instagram_action(cl, callback_data, content):
 
     try:
         if action_type == 'reply':
+            thread_id = None
             try:
                 thread = cl.direct_thread_by_participants([user_id_to_reply])
                 thread_id = json_value(thread, 'thread', 'thread_id')
             except ClientNotFoundError:
+                pass # We will create the thread below if not found
+
+            if not thread_id:
                 cl.logger.info(f"No DM thread found with user {user_id_to_reply}. Creating a new one.")
                 create_payload = {
                     'recipient_users': f'["{user_id_to_reply}"]'
@@ -136,7 +140,7 @@ def perform_instagram_action(cl, callback_data, content):
                 return f"❌ Failed to reply. API response: {result}"
         elif action_type == 'like':
             cl.story_like(story_pk)
-            return f"❤️ Liked {username}'s story."
+            return f"⚠️ Liked {username}'s story."
         elif action_type == 'ignore':
             return f"⏭️ Ignored {username}'s story."
     except Exception as e:
